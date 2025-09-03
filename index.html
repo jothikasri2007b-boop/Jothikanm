@@ -1,0 +1,266 @@
+<!doctype html>
+
+<html>
+
+<head>
+
+  
+
+  <title>Jothika B — Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script defer src="script.js"></script>
+
+</head>
+
+<body>
+
+  <header class="site-header">
+
+    <nav class="nav">
+
+      <a class="logo" href="#">Jothika B</a>
+
+      <ul class="nav-links">
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#skills">Skills</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+      <button class="theme-toggle" aria-label="Toggle theme">✦</button>
+
+    </nav>
+
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+
+      <div class="hero-content">
+
+        <h1>Hi — I'm <span class="name">Jothika B</span></h1>
+
+        <p class="tagline">A budding engineer — Java, Microprocessor, Python & Web enthusiast. I build clean, colorful interfaces and solve problems with code.</p>
+
+        <div class="cta">
+
+          <a class="btn primary" href="#projects">See Projects</a>
+
+          <a class="btn ghost" href="#contact">Contact Me</a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-art">
+
+        <div class="blob blob-1"></div>
+
+        <div class="blob blob-2"></div>
+
+        <div class="card">
+        <ul>
+
+            <li><strong>Location:</strong> India</li>
+
+            <li><strong>Focus:</strong> Embedded systems & Java</li>
+
+            <li><strong>Also:</strong> Python & Web dev</li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="about" class="panel">
+
+      <div class="container">
+
+        <h2>About me</h2>
+
+        <p>Hello — I'm <strong>Jothika B</strong>. I enjoy building small systems projects, learning microprocessors, and making UI that feels friendly and bright. I'm comfortable with Java, Python, HTML, and have hands-on experience with microprocessor concepts.</p>
+
+      </div>
+
+    </section>
+
+    <section id="skills" class="panel alt">
+
+      <div class="container">
+
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill">
+
+            <div class="icon">☕</div>
+
+            <h4>Java</h4>
+
+            <p>Object oriented programming, data structures, basic Spring concepts.</p>
+
+          </div>
+
+          <div class="skill">
+
+            <div class="icon">🧠</div>
+
+            <h4>Microprocessor</h4>
+
+            <p>Assembly basics, interfacing, simple embedded projects and simulations.</p>
+
+          </div>
+
+          <div class="skill">
+
+            <div class="icon">🐍</div>
+
+            <h4>Python</h4>
+
+            <p>Scripting, automation, small data tasks and prototypes.</p>
+
+          </div>
+
+          <div class="skill">
+
+            <div class="icon">🌐</div>
+
+            <h4>HTML & CSS</h4>
+
+            <p>Responsive pages, accessible markup, and colorful design systems.</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="projects" class="panel">
+
+      <div class="container">
+
+        <h2>Projects</h2>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+
+            <h3>Microcontroller demo</h3>
+
+            <p>Simple input/output project demonstrating timers & interrupts (conceptual writeup & code).</p>
+
+            <a class="link" href="#">Read more →</a>
+
+          </article>
+
+          <article class="project-card">
+
+            <h3>Java Portfolio App</h3>
+
+            <p>A small Java app that stores and prints student project data and reports.</p>
+
+            <a class="link" href="#">Read more →</a>
+
+          </article>
+
+          <article class="project-card">
+
+            <h3>Personal Website</h3>
+
+            <p>This colorful portfolio (HTML/CSS/JS) — responsive, minimal, and joyful.</p>
+
+            <a class="link" href="#">Source →</a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="contact" class="panel alt">
+
+      <div class="container contact-panel">
+
+        <h2>Contact</h2>
+
+        <p>Want to collaborate or ask a question? Send a message below.</p>
+
+        <form id="contactForm" class="contact-form" onsubmit="return false;">
+
+          <label>
+
+            <span>Name</span>
+
+            <input id="name" placeholder="Your name" />
+
+          </label>
+
+          <label>
+
+            <span>Email</span>
+
+            <input id="email" placeholder="you@example.com" />
+
+          </label>
+
+          <label>
+
+            <span>Message</span>
+
+            <textarea id="message" rows="4" placeholder="Hi Jothika — I liked your work!"></textarea>
+
+          </label>
+
+          <div class="form-actions">
+
+            <button class="btn primary" id="sendBtn">Send message</button>
+
+            <button class="btn ghost" type="reset">Reset</button>
+
+          </div>
+
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container foot-grid">
+
+      <p>© <span id="year"></span> Jothika B — Built with ❤️</p>
+
+      <div class="socials">
+
+        <a href="#">LinkedIn</a> · <a href="#">GitHub</a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+
+</html>
